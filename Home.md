@@ -9,3 +9,17 @@
 
 * https://atom.io/
 
+
+# Building with Travis-CI
+
+### Generall
+* https://lord.io/blog/2014/travis-multiple-subdirs/
+
+### Headless browser (Firefox, PhantomJS)
+* https://coderwall.com/p/1ny7nq/running-protractor-tests-with-a-headless-browser-on-travis-ci
+* http://docs.travis-ci.com/user/gui-and-headless-browsers/
+* http://julianveling.com/?p=347
+
+### Sauce Labs (all browsers)
+* http://docs.travis-ci.com/user/sauce-connect/
+* https://docs.saucelabs.com/ci-integrations/travis-ci/
