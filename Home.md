@@ -4,9 +4,11 @@
 * [dpunkt-buch-beispiele](https://github.com/angularjs-de/dpunkt-buch-beispiele)  
   Die Quellcode-Beispiele zum Buch "AngularJS: Eine praktische Einführung in das JavaScript-Framework" von Philipp Tarasiewicz und Robin Böhm (dpunkt.verlag)
 
-# Angular2
+# Angular2 Resources
 
 * [Angular Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)
+* [LEARN ANGULAR 2](http://learnangular2.com/) - from the Ionic Team!
+* [thoughtram Blog](http://blog.thoughtram.io/) - from the Angular Master Class guys
 
 # Editor
 
