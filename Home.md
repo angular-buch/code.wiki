@@ -9,6 +9,10 @@
 * [Angular Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)
 * [LEARN ANGULAR 2](http://learnangular2.com/) - from the Ionic Team!
 * [thoughtram Blog](http://blog.thoughtram.io/) - from the Angular Master Class guys
+* [Angular 2 Articles](http://www.syntaxsuccess.com/articleList/angular)
+* Creating Container Components
+   * [Creating Container Components, Part 1: Shadow DOM](https://www.airpair.com/javascript/posts/creating-container-components-part-1-shadow-dom)
+   * [Creating Container Components, Part 3: Angular 2 Component Directives](https://www.airpair.com/angularjs/posts/creating-components-p3-angular2-directives)
 
 # Editor
 
