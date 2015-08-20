@@ -13,6 +13,7 @@
 * Creating Container Components
    * [Creating Container Components, Part 1: Shadow DOM](https://www.airpair.com/javascript/posts/creating-container-components-part-1-shadow-dom)
    * [Creating Container Components, Part 3: Angular 2 Component Directives](https://www.airpair.com/angularjs/posts/creating-components-p3-angular2-directives)
+* [Angular 2 Tutorial von egghead.io](https://egghead.io/technologies/angular2#)
 
 # Editor
 
