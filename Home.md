@@ -38,3 +38,4 @@
 * Website with intro: https://github.com/btford/zone.js/
 * Angular 1.x App with Zone.js -- https://github.com/angular/zone.js/issues/29
 * http://stackoverflow.com/a/34570122 --> Zone.js "monkey patches the world" -- it intercepts all of the asynchronous APIs in the browser. This is why we can use setTimeout() rather than something like $timeout... because setTimeout() is monkey patched.
+* THE CORE CONCEPTS OF ANGULAR 2: http://victorsavkin.com/post/118372404541/the-core-concepts-of-angular-2
