@@ -33,3 +33,7 @@
 ### Sauce Labs (all browsers)
 * http://docs.travis-ci.com/user/sauce-connect/
 * https://docs.saucelabs.com/ci-integrations/travis-ci/
+
+# zone.js
+* Website with intro: https://github.com/btford/zone.js/
+* Angular 1.x App with Zone.js -- https://github.com/angular/zone.js/issues/29
