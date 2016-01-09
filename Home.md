@@ -15,6 +15,10 @@
    * [Creating Container Components, Part 3: Angular 2 Component Directives](https://www.airpair.com/angularjs/posts/creating-components-p3-angular2-directives)
 * [Angular 2 Tutorial von egghead.io](https://egghead.io/technologies/angular2#)
 
+---
+
+* http://blog.ionic.io/angular-2-series-introduction/
+
 # Editor
 
 * https://atom.io/
